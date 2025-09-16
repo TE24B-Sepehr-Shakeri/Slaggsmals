@@ -1,0 +1,14 @@
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\bin\Debug\net9.0\Slaggsmals.exe
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\bin\Debug\net9.0\Slaggsmals.deps.json
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\bin\Debug\net9.0\Slaggsmals.runtimeconfig.json
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\bin\Debug\net9.0\Slaggsmals.dll
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\bin\Debug\net9.0\Slaggsmals.pdb
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\Slaggsmals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\Slaggsmals.AssemblyInfoInputs.cache
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\Slaggsmals.AssemblyInfo.cs
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\Slaggsmals.csproj.CoreCompileInputs.cache
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\Slaggsmals.dll
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\refint\Slaggsmals.dll
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\Slaggsmals.pdb
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\Slaggsmals.genruntimeconfig.cache
+C:\Users\sepehr.shakeri\Documents\Slaggsmals\Slaggsmals\obj\Debug\net9.0\ref\Slaggsmals.dll
